@@ -1,0 +1,22 @@
+body {
+    margin-left: 20px;
+}
+
+.chat {
+    background-color: rgb(61, 156, 123);
+    border-radius: 20px;
+    padding: 20px;
+    display: inline-block;
+    /* margin-bottom: 20px; */
+}
+
+.msg {
+    background-color: rgb(18, 100, 71);
+    color: whitesmoke;
+    padding: 5px 15px;  
+    border-radius: 20px;
+}
+
+.pp{
+    color:rgb(3, 69, 46); 
+}
